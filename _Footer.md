@@ -11,7 +11,7 @@ https://modao.cc/proto/LpHOVipt34y6cnzcJIFOK/sharing?view_mode=device&screen=rbp
 ![AI小助手界面](https://github.com/user-attachments/assets/ad8fb7da-beb5-42bd-8f89-7e95cd51740b)
 
 # 能力图与添加经历界面
-![能力图与添加经历界面](https://github.com/user-attachments/assets/e8c372f1-4e73-46eb-994f-c5ca2440d092)
+![能力图与添加经历界面](https://github.com/user-attachments/assets/d2b1b3ec-d04c-4d89-a381-ea220ed6aa46)
 
 # 我的信息界面
 ![我的信息界面](https://github.com/user-attachments/assets/1af31686-e0c3-4a08-915e-00b31fee09b1)
